@@ -6,6 +6,21 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- Version pins confirmed 2026-12-01: IBM Docs' What's new now lists PAW
+  **2.1.24 (September 24, 2026)** and **2.1.25 (October 26, 2026)**, and the
+  IBM Docs REST API page states the prerequisites "2.1.24 or later [3.1.11]
+  for database management endpoints" and "2.1.25 or later [3.1.12] for user
+  and group management endpoints". The `databases` and `useradmin` groups
+  drop their UNVERIFIED (pre-release) markers in `version_requirements.py`,
+  the service docstrings, `coverage/COVERAGE.md` and the README. The
+  `cloudadmin` group stays pinned at 2.1.24 / 3.1.11 on the collection folder
+  tag alone, because IBM Docs do not name its endpoints. No code behaviour
+  changed (the version gate values are the same), and nothing was live-validated.
+- Coverage reconcile 2026-12-01: IBM's Postman collection unchanged (rev
+  51028184402, 28 folders), diff 0 NEW. Still no Swagger/OpenAPI page; no
+  2.1.26 "What's coming next" page yet.
+
 ## [0.5.0] - 2026-09-18
 
 ### Added

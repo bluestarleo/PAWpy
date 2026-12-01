@@ -9,9 +9,9 @@ deployments) copy users between environments.
 Source: IBM's designated Postman collection, folder "User admin (2.1.25 &
 3.1.12)", plus the IBM Community announcement thread (Sept 2026 update:
 "adding supported endpoints for users, groups, and database management").
-These builds were not yet GA when the wrapper was written, so the
-``useradmin`` API group is pinned at 2.1.25 / 3.1.12 but marked UNVERIFIED
-until IBM's "What's new" confirms it — see :mod:`PAWpy.version_requirements`.
+The ``useradmin`` API group is pinned at 2.1.25 / 3.1.12, CONFIRMED by the
+IBM Docs REST API prerequisites (PAW 2.1.25 GA 2026-10-26) — see
+:mod:`PAWpy.version_requirements`. Not yet live-validated against a 2.1.25+ server.
 
 Users
     GET    /api/v1/useradmin/users                         list

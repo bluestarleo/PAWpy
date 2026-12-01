@@ -60,11 +60,12 @@ All base paths (`content_base`, `content_v1_base`, `admin_base`,
 constructor-overridable, since they vary across PAW builds (`/pacontent/v1`
 vs `/api/v1/content`).
 
-> **Pre-release surfaces.** `DatabaseService`, `UserAdminService` and
-> `CloudAdminService` wrap folders that IBM's Postman collection tags for PAW
-> 2.1.24/3.1.11 and 2.1.25/3.1.12. At the time of writing IBM's latest GA
-> "What's new" was 2.1.23, so these version pins are marked UNVERIFIED in
-> `version_requirements.py` until IBM publishes the release notes.
+> **Newer surfaces.** `DatabaseService` needs PAW 2.1.24/3.1.11 and
+> `UserAdminService` needs 2.1.25/3.1.12 — both pins confirmed by the IBM Docs
+> REST API prerequisites (2.1.24 GA 2026-09-24, 2.1.25 GA 2026-10-26).
+> `CloudAdminService` (PA on Cloud only) is pinned at 2.1.24/3.1.11 from IBM's
+> Postman collection folder tag; IBM Docs do not name its endpoints. None of
+> the three has been live-validated yet.
 
 ## Auth Modes
 
@@ -218,8 +219,10 @@ entries in `CHANGELOG.md` and Roadmap items below.
 - [x] `CloudAdminService` — PA on Cloud subscriptions/invitations (`/api/v1/cloudadmin`)
 - [x] `TM1ProxyService.get_metrics()` — typed helper for the TM1 Metrics API
       (`GET {db}/api/v1/Metrics()`)
-- [ ] Live-validate the 2.1.24 / 2.1.25 surfaces once a GA build is available and
-      drop the UNVERIFIED markers
+- [x] Confirm the 2.1.24 / 2.1.25 version pins against IBM release notes
+      (2026-12-01: both GA; pins confirmed by the IBM Docs REST API prerequisites)
+- [ ] Live-validate `DatabaseService` / `UserAdminService` against a 2.1.24+ /
+      2.1.25+ PAW (both are GA; needs the target PAW upgraded)
 - [ ] `ViewService` — PAW view CRUD
 - [ ] `EmbedTokenService` — generate scoped embed tokens
 - [ ] `MCPService` — PAW MCP endpoint integration. **Scope decision still open**:

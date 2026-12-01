@@ -5,9 +5,10 @@
 IBM-hosted Planning Analytics; on-prem / Local PAW does not expose these.
 
 Source: IBM's designated Postman collection, folder "PA on Cloud Admin
-(2.1.24 & 3.1.11)". Not yet GA when the wrapper was written, so the
-``cloudadmin`` API group is pinned at 2.1.24 / 3.1.11 but marked UNVERIFIED
-until IBM's "What's new" confirms it — see :mod:`PAWpy.version_requirements`.
+(2.1.24 & 3.1.11)". The ``cloudadmin`` API group is pinned at 2.1.24 /
+3.1.11. PAW 2.1.24 has been GA since 2026-09-24, but IBM Docs do not name these
+endpoints, so the pin rests on the collection folder tag alone — see
+:mod:`PAWpy.version_requirements`.
 
     GET    /api/v1/cloudadmin/subscriptionDetails          subscription details
     GET    /api/v1/cloudadmin/subscriptions                available subscriptions

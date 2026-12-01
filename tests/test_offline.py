@@ -272,7 +272,7 @@ def test_admin_surfaces_wired_and_gated():
     assert paw.requires("databases") == "2.1.24"
     assert min_version_for("databases", "3.1.0") == "3.1.11"
     assert min_version_for("useradmin", "3.1.0") == "3.1.12"
-    paw.paw_version = "2.1.23"          # latest GA at reconcile time -> none supported
+    paw.paw_version = "2.1.23"          # last build before these groups -> none supported
     assert paw.supports("databases") is False
     assert paw.supports("useradmin") is False
     assert paw.supports("cloudadmin") is False

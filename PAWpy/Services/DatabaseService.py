@@ -8,10 +8,10 @@ delete a database and manage its backups.
 Source: IBM's designated Postman collection, folder "Databases (2.1.24 &
 3.1.11)", plus the IBM Community announcement thread (Sept 2026 update:
 "adding supported endpoints for users, groups, and database management …
-options that mirror the buttons in PAA database details"). These builds were
-not yet GA when the wrapper was written, so the ``databases`` API group is
-pinned at 2.1.24 / 3.1.11 but marked UNVERIFIED until IBM's "What's new"
-confirms it — see :mod:`PAWpy.version_requirements`.
+options that mirror the buttons in PAA database details"). The ``databases``
+API group is pinned at 2.1.24 / 3.1.11, CONFIRMED by the IBM Docs REST API
+prerequisites (PAW 2.1.24 GA 2026-09-24) — see :mod:`PAWpy.version_requirements`.
+Not yet live-validated against a 2.1.24+ server.
 
     GET    /api/v1/databases                                              list
     POST   /api/v1/databases/servers('<db>')/start                        start
