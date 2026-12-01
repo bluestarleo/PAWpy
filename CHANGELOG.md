@@ -6,6 +6,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-01
+
 ### Changed
 - Version pins confirmed 2026-12-01: IBM Docs' What's new now lists PAW
   **2.1.24 (September 24, 2026)** and **2.1.25 (October 26, 2026)**, and the
@@ -158,7 +160,8 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Typed exception hierarchy (`PAWException` and subclasses).
 - 14 offline tests covering URL building, OData/path encoding, and config validation.
 
-[Unreleased]: https://github.com/bluestarleo/PAWpy/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/bluestarleo/PAWpy/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/bluestarleo/PAWpy/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/bluestarleo/PAWpy/compare/v0.4.1...v0.5.0
 [0.4.1]: https://github.com/bluestarleo/PAWpy/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/bluestarleo/PAWpy/compare/v0.3.0...v0.4.0
